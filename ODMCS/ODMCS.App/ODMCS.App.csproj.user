@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="UI\Controls\PatientMedicalProfileDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\MainShellForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module2\DonorManagementControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module2\PatientManagementControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module2\RecipientManagementControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module3\BloodGroupTestingControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module3\CompatibilityAssessmentControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\Module3\HlaTestingControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Modules\OverviewControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

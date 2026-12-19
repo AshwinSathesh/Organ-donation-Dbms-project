@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\OneDrive\\Documents\\GitHub\\Organ-donation-Dbms-project\\ODMCS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{145AB36F-FF75-413F-9CCF-005C4294BCB1}|ODMCS.App\\ODMCS.App.csproj|c:\\users\\asus\\onedrive\\documents\\github\\organ-donation-dbms-project\\odmcs\\odmcs.app\\repositories\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145AB36F-FF75-413F-9CCF-005C4294BCB1}|ODMCS.App\\ODMCS.App.csproj|solutionrelative:odmcs.app\\repositories\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145AB36F-FF75-413F-9CCF-005C4294BCB1}|ODMCS.App\\ODMCS.App.csproj|c:\\users\\asus\\onedrive\\documents\\github\\organ-donation-dbms-project\\odmcs\\odmcs.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145AB36F-FF75-413F-9CCF-005C4294BCB1}|ODMCS.App\\ODMCS.App.csproj|solutionrelative:odmcs.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DonorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\Documents\\GitHub\\Organ-donation-Dbms-project\\ODMCS\\ODMCS.App\\Repositories\\DonorRepository.cs",
+              "RelativeDocumentMoniker": "ODMCS.App\\Repositories\\DonorRepository.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\Documents\\GitHub\\Organ-donation-Dbms-project\\ODMCS\\ODMCS.App\\Repositories\\DonorRepository.cs",
+              "RelativeToolTip": "ODMCS.App\\Repositories\\DonorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T03:55:47.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\Documents\\GitHub\\Organ-donation-Dbms-project\\ODMCS\\ODMCS.App\\Program.cs",
+              "RelativeDocumentMoniker": "ODMCS.App\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\Documents\\GitHub\\Organ-donation-Dbms-project\\ODMCS\\ODMCS.App\\Program.cs",
+              "RelativeToolTip": "ODMCS.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T03:55:27.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
